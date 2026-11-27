@@ -1,0 +1,54 @@
+{
+  "currentVersion": "1.1.0",
+  "minRequiredVersion": "1.0.0",
+  "forceUpdate": false,
+  "iosStoreUrl": "https://apps.apple.com/app/id6830133361",
+  "androidStoreUrl": "https://play.google.com/store/apps/details?id=com.witchyard.sanctuary",
+  "messages": {
+    "tr": {
+      "title": "Yeni Tapınak Sürümü Hazır",
+      "body": "Witch Yard; Kristal İlimleri, Şamanik Ritim Stüdyosu ve yeni simya iyileştirmeleriyle güncellendi. Devam etmek için lütfen uygulamayı son sürüme yükseltin.",
+      "btn": "✦ Mağazadan Şimdi Güncelle"
+    },
+    "en": {
+      "title": "New Sanctuary Update Required",
+      "body": "Witch Yard has been upgraded with the Crystal Compendium, Shamanic Drum Studio, and vital sanctuary improvements. Please update from the Store to continue.",
+      "btn": "✦ Update Now on Store"
+    },
+    "de": {
+      "title": "Neues Heiligtums-Update verfügbar",
+      "body": "Witch Yard wurde mit dem Kristall-Kompendium und dem Schamanischen Trommelstudio aktualisiert. Bitte aktualisieren Sie die App im Store.",
+      "btn": "✦ Jetzt im Store aktualisieren"
+    },
+    "fr": {
+      "title": "Mise à jour du Sanctuaire requise",
+      "body": "Witch Yard a été enrichi du Compendium des Cristaux et du Studio de Tambour Chamanique. Veuillez mettre à jour l'application depuis le Store.",
+      "btn": "✦ Mettre à jour maintenant"
+    },
+    "es": {
+      "title": "Nueva actualización del Santuario",
+      "body": "Witch Yard se ha actualizado con el Compendio de Cristales y el Estudio de Tambor Chamánico. Actualiza desde la tienda para continuar.",
+      "btn": "✦ Actualizar en la Tienda"
+    },
+    "pt": {
+      "title": "Nova Atualização do Santuário",
+      "body": "O Witch Yard foi atualizado com o Compêndio de Cristais e o Estúdio de Tambor Xamânico. Atualize na loja para continuar.",
+      "btn": "✦ Atualizar na Loja"
+    },
+    "sv": {
+      "title": "Ny uppdatering krävs",
+      "body": "Witch Yard har uppdaterats med Kristallkompendiet och Shamanisk Trumstudio. Vänligen uppdatera i butiken för att fortsätta.",
+      "btn": "✦ Uppdatera nu"
+    },
+    "ja": {
+      "title": "最新バージョンへの更新が必要です",
+      "body": "Witch Yardに天然石図鑑とシャーマニック・ドラムスタジオが追加されました。ストアより最新版へアップデートしてください。",
+      "btn": "✦ ストアでアップデート"
+    },
+    "ko": {
+      "title": "새로운 성소 업데이트 필요",
+      "body": "Witch Yard에 천연석 도감과 샤머니즘 드럼 스튜디오가 업데이트되었습니다. 계속하려면 스토어에서 최신 버전으로 업데이트해 주세요.",
+      "btn": "✦ 스토어에서 업데이트"
+    }
+  }
+}
